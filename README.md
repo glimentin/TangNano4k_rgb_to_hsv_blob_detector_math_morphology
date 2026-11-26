@@ -44,6 +44,7 @@ mcu/blob_uart_demo.c	—	Прошивка для M3: читает регистр
 [Tang Nano 4K: Getting Started with Its Cortex M3 Core](https://www.youtube.com/watch?v=pC7OXV67fqM)
 
 полезные ссылки:
+
 [grughuhler/tang_4k_apb](https://github.com/grughuhler/tang_4k_apb) 
 
 [Alchitry — Hexapod](https://alchitry.com/tutorials/projects/hexapod/)
