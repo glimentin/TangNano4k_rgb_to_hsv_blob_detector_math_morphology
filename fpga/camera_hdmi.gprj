@@ -1,0 +1,32 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW1NSR-4C" pn="GW1NSR-LV4CQN48PC6/I5">gw1nsr4c-000</Device>
+    <FileList>
+        <File path="src/apb_blob_registers.v" type="file.verilog" enable="1"/>
+        <File path="src/blob_detector.v" type="file.verilog" enable="1"/>
+        <File path="src/camera/cmos_8_16bit.v" type="file.verilog" enable="1"/>
+        <File path="src/camera/sccb_Controller.v" type="file.verilog" enable="1"/>
+        <File path="src/camera/sccb_Interface.v" type="file.verilog" enable="1"/>
+        <File path="src/camera/sccb_Registers.v" type="file.verilog" enable="1"/>
+        <File path="src/dvi_tx/dvi_tx.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_empu/gowin_empu.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_pllvr/gowin_pllvr.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_sdp/feature_ram/feature_ram.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_sdp/run_ram/run_ram.v" type="file.verilog" enable="1"/>
+        <File path="src/hyperram_memory_interface/hyperram_memory_interface.v" type="file.verilog" enable="1"/>
+        <File path="src/math_filter_morphology.v" type="file.verilog" enable="1"/>
+        <File path="src/pixel_coord_gen.v" type="file.verilog" enable="1"/>
+        <File path="src/rgb_to_hsv.v" type="file.verilog" enable="1"/>
+        <File path="src/run_fifo.v" type="file.verilog" enable="1"/>
+        <File path="src/soc_top.v" type="file.verilog" enable="1"/>
+        <File path="src/syn_code/syn_gen.v" type="file.verilog" enable="1"/>
+        <File path="src/threshold_and_detect.v" type="file.verilog" enable="1"/>
+        <File path="src/video_frame_buffer/video_frame_buffer.v" type="file.verilog" enable="1"/>
+        <File path="src/video_top.v" type="file.verilog" enable="1"/>
+        <File path="src/dk_video.cst" type="file.cst" enable="1"/>
+        <File path="src/dk_video.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>
