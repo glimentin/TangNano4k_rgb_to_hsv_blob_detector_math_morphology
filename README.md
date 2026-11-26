@@ -38,9 +38,14 @@ src/gowin_empu/gowin_empu.v	Gowin_EMPU_Top	IP твёрдого Cortex-M3 в GW1N
 mcu/blob_uart_demo.c	—	Прошивка для M3: читает регистры результатов и печатает строку в UART (9600 8-N-1).
 
 видео:
+
 [Tang Nano 4K Cortex M3 APB Access to FPGA-Based Designs](https://www.youtube.com/watch?v=6wGrsRgHWBU)
+
 [Tang Nano 4K: Getting Started with Its Cortex M3 Core](https://www.youtube.com/watch?v=pC7OXV67fqM)
+
 полезные ссылки:
 [grughuhler/tang_4k_apb](https://github.com/grughuhler/tang_4k_apb) 
+
 [Alchitry — Hexapod](https://alchitry.com/tutorials/projects/hexapod/)
-[Gowin FPGA Tutorials — Gowin EMPU](https://github.com/dhia-zerrari/gowin_fpga_tutorials/blob/main/gowin_emp
+
+[Gowin FPGA Tutorials — Gowin EMPU](https://github.com/dhia-zerrari/gowin_fpga_tutorials/blob/main/gowin_empu/README.md)
